@@ -62,6 +62,7 @@ These are personal, host-level preferences; they do not modify any project repos
 |---|---|---|---|
 | `codebase-design` | Design deep modules and clean seams | Automatic | Matt Pocock |
 | `diagnosing-bugs` | Diagnose difficult bugs and regressions without silently implementing a fix | Explicit | Matt Pocock, customized |
+| `documentation` | Create, update or audit software documentation and technical diagrams from repository evidence | Automatic | Personal, primary-source references |
 | `domain-modeling` | Sharpen domain language, contexts, and architecture decisions | Explicit | Matt Pocock, customized |
 | `execution-loop-planner` | Execute long, multi-slice goals with compact recovery state | Explicit | Personal |
 | `github-pr-template` | Write consistent, evidence-based pull request descriptions | Automatic | Personal |

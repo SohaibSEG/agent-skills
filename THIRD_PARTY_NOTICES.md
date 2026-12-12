@@ -54,6 +54,7 @@ The installed skill states that it was adapted for the Codex skill collection an
 
 The following are maintained as personal skills in this repository and are not attributed to the third-party collections above:
 
+- `documentation` — original synthesis; reviewed sources are linked in its research notes and no upstream code or instruction files are bundled.
 - `execution-loop-planner`
 - `github-pr-template`
 - `handoff-session-context`

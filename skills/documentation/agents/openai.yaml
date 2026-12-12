@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentation"
+  short_description: "Document code, contracts, architecture, and flows"
+  default_prompt: "Use $documentation to document this system from code evidence, with useful diagrams and explicit unknowns."
