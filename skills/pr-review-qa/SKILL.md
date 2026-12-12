@@ -88,6 +88,15 @@ Reproduce and verify each candidate finding against the exact head. Reject specu
 
 Use [references/report-format.md](references/report-format.md). Lead with actionable findings ordered by severity. Include a claim-verification matrix, test evidence, unverified areas, and cleanup state. Do not post the report to GitHub or change review state.
 
+If the user separately authorizes publishing QA findings, prepare a reviewer-facing
+version rather than copying the private report or final task recap. Keep findings,
+code rationale, exact validation results and material test gaps. Omit private user
+instructions, approval discussions, local artifact paths/destinations, cleanup details,
+agent coordination and narration of unrequested actions not taken. Review the exact
+outgoing text for this boundary before posting; do not explain private omissions in
+the published comment. Keep artifact delivery and execution decisions in the user
+conversation unless the user explicitly asks to publish those details.
+
 ### 7. Clean up
 
 Stop and remove only services, worktrees, databases, blobs, processes, and temporary environment files created by this review. Never delete or reset a pre-existing resource. Retain only compact redacted logs and UI screenshots outside the repository, and report their paths. If cleanup is incomplete, name the exact remaining resource and recovery command.

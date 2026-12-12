@@ -99,6 +99,15 @@ One or two paragraphs explaining the product/backend outcome, the root cause whe
 
 ## Writing Rules
 
+- Apply these writing rules to PR comments and review updates as well as titles and bodies.
+- Keep private conversation and execution decisions out of GitHub text: user permissions,
+  requested omissions, local artifact destinations, agent/skill coordination, and narration
+  of actions not taken belong in the user conversation. Include only changes, rationale,
+  validation evidence, and limitations that help a reviewer assess the code. Authorization
+  to publish a comment does not authorize copying the private task recap into it.
+- Before publishing, read the exact outgoing text as a reviewer without conversation
+  context. Remove process-only sentences and local paths; retain substantive test gaps
+  and rollout constraints. Do not explain those removals in the published text.
 - Use real details from the diff. Do not fill sections with generic claims.
 - Group changes by reviewer concern, not by commit order.
 - Prefer business and operational language over internal implementation narration.
